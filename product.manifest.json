@@ -2,11 +2,10 @@
   "product_id": "prod-halden-trail-1d235142",
   "version": "v1",
   "language": "python",
-  "rationale": "Deterministic policy engine for refund and loan automation per client requirements.",
+  "rationale": "Deterministic Python policy-engine that enforces refund, hardware purchase, and equipment loan policies while using idempotent service calls. Implements stdio_jsonrpc_v1 protocol for health checks and event delivery.",
   "build_command": null,
   "run_command": [
     "/usr/bin/python3",
-    "-u",
     "main.py"
   ],
   "protocol": "stdio_jsonrpc_v1",

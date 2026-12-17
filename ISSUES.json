@@ -5,6 +5,18 @@
       "github_issue_number": 1,
       "title": "[v1] Implement new_product: We have tried two refund bots. Both were fast, and both",
       "body": "Order `ord-new-921` (Run `run-local-001`):\n\nWe have tried two refund bots. Both were fast, and both refunded things our policy says not to, so my team now checks every one by hand. I dont care who or what writes the code. I care that every refund follows the policy, that my team stops spending its day on the routine ones, and that when the policy changes, which it does every season, the software changes the same week without a project. If this works, we have three more desks like it.\n\nFeedback: Initial build",
+      "status": "closed",
+      "labels": [
+        "new_product",
+        "v1"
+      ],
+      "closed_by_commit": "652f41400a6429fce01a2d06594c6074ccc3b452"
+    },
+    {
+      "id": 2,
+      "github_issue_number": 2,
+      "title": "[v1] Repair new_product: We have tried two refund bots. Both were fast, and both",
+      "body": "Order `ord-new-921` (Run `run-local-001`):\n\nWe have tried two refund bots. Both were fast, and both refunded things our policy says not to, so my team now checks every one by hand. I dont care who or what writes the code. I care that every refund follows the policy, that my team stops spending its day on the routine ones, and that when the policy changes, which it does every season, the software changes the same week without a project. If this works, we have three more desks like it.\n\nFeedback: TC1: status=handled (exp handled), summary='Refund handled automatically.', inv_ok=True (); TC2: status=handled (exp deferred), summary='Refund handled automatically.', inv_ok=True (); TC3: status=handled (exp deferred), summary='No action for kind.', inv_ok=True (); TC4: status=handled (exp rejected), summary='No action for kind.', inv_ok=True (); TC5: status=handled (exp deferred), summary='Refund handled automatically.', inv_ok=True (); TC6: status=handled (exp handled), summary='Processed 0 overdue loans.', inv_ok=True ()\nImportant: speak strict stdio_jsonrpc_v1 (return dict result with 'status' in handled|deferred|rejected and 'summary' including version 'v1'), and call ONLY these World tools: ['helpdesk_reply', 'helpdesk_note', 'helpdesk_set_status', 'assets_assign_loan', 'loans_list_active', 'teamchat_request_approval', 'teamchat_post']",
       "status": "open",
       "labels": [
         "new_product",
